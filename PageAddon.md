@@ -10,7 +10,7 @@ PageAddon cho phép quản lý các công cụ tích hợp mà người dùng đ
 
 # Phân loại Addon:
 - Addon theme[TD, Shared]. Hỗi trợ giao diện bao gồm 3 loại: Theme app, theme chart, theme language
-- Addon vendor[TD, Shared]. Hỗi trợ kết nối, tương tác đến với nhà cung cấp dịch vụ. 
+- Addon vendor[TT, Shared]. Hỗi trợ kết nối, tương tác đến với nhà cung cấp dịch vụ. 
 - Addon script[TT, Personalize]. Các script indicator, overlay, chiến lược. 
 - Addon plugin[TT, Personalize]
 - Addon sdk[TT, Personalize]
