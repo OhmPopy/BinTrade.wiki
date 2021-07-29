@@ -1,0 +1,1 @@
+![](https://github.com/OhmPopy/BinTrade/blob/master/update_demo%5B1%5D.gif?raw=true)
